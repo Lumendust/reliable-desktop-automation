@@ -1,0 +1,5 @@
+output/
+*.log
+*.jsonl
+tools/wechat_account_table.csv
+tools/wechat_accounts.psd1

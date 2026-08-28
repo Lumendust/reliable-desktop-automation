@@ -10,6 +10,10 @@ The `.skill` package is intended for the Codex Skill system, so direct installat
 
 The reusable core is the state machine, success/failure evidence, clean restart, bounded retry, logging, and final artifact validation. To use it outside Codex, port these instructions to the target agent's skill or prompt format; the archive itself is not a universal plugin.
 
+## Reference implementation
+
+The [WeChat desktop downloader example](examples/wechat-downloader/) shows how to apply the method to a real Windows application. It contains sanitized PowerShell adapters, monitors, and a placeholder CSV; it does not include the third-party downloader binary, accounts, cookies, logs, or downloaded content.
+
 ## What it solves
 
 Desktop automation often fails for reasons that a click macro cannot see:
