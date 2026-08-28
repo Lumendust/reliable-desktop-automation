@@ -5,6 +5,14 @@ description: Build reliable automations for Windows desktop applications when no
 
 # Reliable Desktop Automation
 
+## Tool compatibility
+
+This package is formatted for the Codex Skill system, so direct installation and automatic triggering are Codex-specific. The method itself is not tied to a Codex-private API, model, or computer-control implementation.
+
+Use ChatGPT computer control, another desktop-control surface, or a human-assisted inspection step during discovery. Keep the reusable parts—success evidence, state transitions, clean recovery, bounded retries, logging, and final validation—independent from that control surface.
+
+When adapting this Skill to another agent ecosystem, port the workflow and application adapter to that ecosystem's instruction format. Do not assume that importing the `.skill` archive alone will make another agent recognize it.
+
 ## Core principle
 
 Treat desktop automation as a state machine with evidence, not as a sequence of clicks.

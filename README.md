@@ -4,6 +4,12 @@ A reusable Codex Skill for reliable Windows desktop automation when no suitable 
 
 It turns intermittent click-based workflows into state-based, evidence-driven, and recoverable automations.
 
+## Compatibility
+
+The `.skill` package is intended for the Codex Skill system, so direct installation and automatic triggering are Codex-specific. The underlying method is tool-agnostic: discovery can use ChatGPT computer control, another desktop-control tool, or a human-assisted inspection step.
+
+The reusable core is the state machine, success/failure evidence, clean restart, bounded retry, logging, and final artifact validation. To use it outside Codex, port these instructions to the target agent's skill or prompt format; the archive itself is not a universal plugin.
+
 ## What it solves
 
 Desktop automation often fails for reasons that a click macro cannot see:
